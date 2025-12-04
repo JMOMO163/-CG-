@@ -1,0 +1,8 @@
+{
+  "name": "GameCG Forge - AI Character Generator",
+  "description": "Professional Game CG Character Generator using Gemini 3 Pro. Features intelligent analysis, style transfer, and high-resolution rendering (up to 4K).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
